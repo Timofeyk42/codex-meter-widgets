@@ -6,7 +6,7 @@ The Android edition adds Material You home widgets for Codex limits, ChatGPT sho
 
 ## Install and updates
 
-See [GitHub Releases](https://github.com/Timofeyk42/codex-meter-widgets/releases) for signed phone and Wear OS APKs. In Obtainium, add `https://github.com/Timofeyk42/codex-meter-widgets` and use `/CodexMeter-[0-9][^/]*\.apk$` as the APK link filter for the phone. The separate `CodexMeter-Wear-*.apk` is for the watch; do not install it on the phone.
+See [GitHub Releases](https://github.com/Timofeyk42/codex-meter-widgets/releases) for signed phone and Wear OS APKs. In Obtainium, add `https://github.com/Timofeyk42/codex-meter-widgets` and use `(?:^|/)CodexMeter-[0-9][^/]*\.apk$` as the APK link filter for the phone. The separate `CodexMeter-Wear-*.apk` is for the watch; do not install it on the phone.
 
 The release can update an earlier custom build only if Android recognizes the same signing certificate. It cannot update a build signed by upstream or another packager. Back up or export any needed data before replacing an incompatible build.
 
