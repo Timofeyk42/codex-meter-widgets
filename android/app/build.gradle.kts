@@ -38,8 +38,8 @@ android {
         applicationId = "dev.bennett.codexmeter"
         minSdk = 26
         targetSdk = 36
-        versionCode = 31
-        versionName = "3.0.0"
+        versionCode = 32
+        versionName = "3.0.1"
         providers.gradleProperty("demoVersionCode").orNull?.toIntOrNull()?.let {
             versionCode = it
         }
@@ -47,7 +47,7 @@ android {
             versionName = it
         }
         val updateApiUrl = providers.gradleProperty("demoUpdateUrl").orNull
-            ?: "https://api.github.com/repos/BenItBuhner/Codex-Meter/releases?per_page=30" // pragma: allowlist secret
+            ?: "https://api.github.com/repos/Timofeyk42/codex-meter-widgets/releases?per_page=30" // pragma: allowlist secret
         buildConfigField("String", "UPDATE_API_URL",
             "\"${updateApiUrl.replace("\\", "\\\\").replace("\"", "\\\"")}\"")
         // Antigravity's Google sign-in client comes from the build environment, never the repo.
@@ -68,7 +68,7 @@ android {
 
     signingConfigs {
         create("localRelease") {
-            val signingDir = rootProject.file(".local-signing")
+            val signingDir = rootProject.file(System.getenv("CODEX_METER_SIGNING_DIR") ?: ".local-signing")
             val keyStore = signingDir.resolve("codex-meter-local.p12")
             val passwordFile = signingDir.resolve("password")
             if (keyStore.isFile && passwordFile.isFile) {

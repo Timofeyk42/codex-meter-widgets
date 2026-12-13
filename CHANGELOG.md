@@ -2,6 +2,15 @@
 
 ## Unreleased
 
+## 3.0.1 - 2026-12-13
+
+First independent GitHub release of Codex Meter Widgets, based on Codex Meter by Bennett.
+
+- Android: Material You widgets for limits, ChatGPT shortcuts, and daily token activity from the Codex profile.
+- The activity grid has rounded cells, six brightness levels, and improved monochrome contrast.
+- Wear OS: includes the matching companion app and local tile/dashboard customizations.
+- Android update discovery points to this repository. Provides separately signed phone and watch APKs.
+
 ## 3.0.0 — 2026-11-06
 
 Codex Meter 3.0 is the biggest update yet. It now tracks **24 AI coding providers**, runs on **Android, Wear OS, iPhone, iPad, Apple Watch, Mac, Windows and Linux**, has new **One UI 9** and **Liquid Glass** designs, and shows your usage **inside the AI apps you're using**.

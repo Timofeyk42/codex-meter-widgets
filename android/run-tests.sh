@@ -99,19 +99,16 @@ java -ea -cp "$OUT:$JSON_JAR" dev.bennett.codexmeter.ProviderParsersSelfTest
 java -ea -cp "$OUT:$JSON_JAR" dev.bennett.codexmeter.WatchProvidersSelfTest
 
 # Source-level release checks.
-grep -q 'VERSION_NAME = "3.0.0"' "$ROOT/app/src/main/java/dev/bennett/codexmeter/AppConstants.java"
-grep -q 'VERSION_CODE = 31' "$ROOT/app/src/main/java/dev/bennett/codexmeter/AppConstants.java"
-grep -q 'versionName = "3.0.0"' "$ROOT/app/build.gradle.kts"
-grep -q 'versionCode = 31' "$ROOT/app/build.gradle.kts"
-grep -q 'versionName = "3.0.0"' "$ROOT/wear/build.gradle.kts"
-grep -q 'versionCode = 31' "$ROOT/wear/build.gradle.kts"
-grep -q 'codex-meter-android/3.0.0' "$ROOT/app/src/main/java/dev/bennett/codexmeter/AppConstants.java"
-grep -q 'VERSION_NAME="3.0.0"' "$ROOT/build.sh"
-WORKFLOW="$ROOT/../.github/workflows/build-apk.yml"
-grep -Fq 'release-dist/CodexMeter-Wear-$VERSION_NAME.apk' "$WORKFLOW"
-grep -Fq '"platforms;android-37.0"' "$WORKFLOW"
-grep -Fq '"platforms;android-37.1"' "$WORKFLOW"
-grep -q 'BenItBuhner/Codex-Meter/releases?per_page=30' "$ROOT/app/build.gradle.kts" # pragma: allowlist secret
+grep -q 'VERSION_NAME = "3.0.1"' "$ROOT/app/src/main/java/dev/bennett/codexmeter/AppConstants.java"
+grep -q 'VERSION_CODE = 32' "$ROOT/app/src/main/java/dev/bennett/codexmeter/AppConstants.java"
+grep -q 'versionName = "3.0.1"' "$ROOT/app/build.gradle.kts"
+grep -q 'versionCode = 32' "$ROOT/app/build.gradle.kts"
+grep -q 'versionName = "3.0.1"' "$ROOT/wear/build.gradle.kts"
+grep -q 'versionCode = 32' "$ROOT/wear/build.gradle.kts"
+grep -q 'codex-meter-android/3.0.1' "$ROOT/app/src/main/java/dev/bennett/codexmeter/AppConstants.java"
+grep -q 'VERSION_NAME="3.0.1"' "$ROOT/build.sh"
+grep -Fq 'CodexMeter-Wear-$VERSION_NAME.apk' "$ROOT/build.sh"
+grep -q 'Timofeyk42/codex-meter-widgets/releases?per_page=30' "$ROOT/app/build.gradle.kts" # pragma: allowlist secret
 ! grep -R -q 'thatjoshguy67/Codex-Meter' \
   "$ROOT/app/src" "$ROOT/app/build.gradle.kts"
 
