@@ -1,0 +1,13 @@
+<resources>
+    <string name="token_activity_name">Активность токенов</string>
+    <string name="token_activity_description">Токены по дням из твоего профиля Codex</string>
+    <string name="token_activity_empty">Ждём данные профиля</string>
+    <string name="token_activity_refresh">Обновить</string>
+    <string name="token_activity_help">Токены по дням берутся из профиля Codex, а не из локальных журналов. Данные за сегодня могут появляться с задержкой.</string>
+    <string name="token_activity_loaded">Последняя дата: %1$s · активных дней: %2$s</string>
+    <string name="token_activity_error">Не удалось обновить профиль. Сохранённая история не изменилась.</string>
+    <string name="token_activity_summary">Активность Codex за %1$d нед. Токенов: %2$s</string>
+    <string name="token_activity_signin">Войти в Codex Meter</string>
+    <string name="token_activity_signed_out">Войди, чтобы увидеть активность</string>
+    <string name="token_activity_no_days">В профиле пока нет активности по дням</string>
+</resources>

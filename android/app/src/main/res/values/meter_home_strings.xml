@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="meter_home_title">Codex Meter</string>
+    <string name="meter_home_name">Codex limits · Material</string>
+    <string name="meter_home_description">Remaining Codex limits and quick actions</string>
+    <string name="meter_home_five">5 hours</string>
+    <string name="meter_home_week">Week</string>
+    <string name="meter_home_month">Month</string>
+    <string name="meter_home_history">History</string>
+    <string name="meter_home_settings">Settings</string>
+    <string name="meter_home_refresh">Refresh</string>
+    <string name="meter_home_next">Next reset</string>
+    <string name="meter_home_updated">Updated at</string>
+    <string name="meter_home_dash">—</string>
+    <string name="meter_home_signed_out">Sign in to see limits</string>
+    <string name="meter_home_empty">Waiting for data</string>
+    <string name="meter_home_cached">Saved data</string>
+    <string name="meter_home_full_window">5:00</string>
+</resources>

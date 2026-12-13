@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@android:id/background" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="10dp" android:background="@drawable/meter_home_outer">
+<LinearLayout android:layout_width="match_parent" android:layout_height="50dp" android:orientation="horizontal" android:gravity="center_vertical" android:background="@drawable/meter_home_circle">
+<LinearLayout android:id="@+id/meter_home_open" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" android:orientation="horizontal" android:gravity="center_vertical">
+<ImageView android:layout_width="25dp" android:layout_height="25dp" android:layout_marginStart="15dp" android:src="@drawable/ic_codex_logo" android:tint="@color/meter_home_ink" android:importantForAccessibility="no"/>
+<LinearLayout android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1" android:orientation="vertical" android:layout_marginStart="11dp">
+<TextView style="@style/MeterHomeTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/meter_home_title" android:textSize="17sp"/>
+<TextView android:id="@+id/meter_home_status" style="@style/MeterHomeTitle" android:layout_width="match_parent" android:layout_height="wrap_content" android:visibility="gone" android:textSize="11sp" android:textColor="@color/meter_home_secondary"/>
+</LinearLayout>
+</LinearLayout>
+<ImageView android:id="@+id/meter_home_refresh" android:layout_width="48dp" android:layout_height="match_parent" android:padding="12dp" android:scaleType="fitCenter" android:src="@drawable/ic_refresh" android:tint="@color/meter_home_ink" android:contentDescription="@string/meter_home_refresh"/>
+</LinearLayout>
+<FrameLayout android:layout_width="1dp" android:layout_height="10dp"/>
+<LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="horizontal">
+<LinearLayout android:id="@+id/meter_home_five" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" style="@style/MeterHomeTile">
+<TextView android:id="@+id/meter_home_five_value" style="@style/MeterHomeValue" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="24sp" android:text="@string/meter_home_dash"/>
+<TextView android:id="@+id/meter_home_five_label" style="@style/MeterHomeLabel" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="13sp" android:text="@string/meter_home_five"/>
+<TextView android:id="@+id/meter_home_five_reset" style="@style/MeterHomeLabel" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="11sp" android:text="@string/meter_home_dash"/>
+</LinearLayout>
+<FrameLayout android:layout_width="7dp" android:layout_height="1dp"/>
+<LinearLayout android:id="@+id/meter_home_long" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" style="@style/MeterHomeTile">
+<TextView android:id="@+id/meter_home_long_value" style="@style/MeterHomeValue" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="24sp" android:text="@string/meter_home_dash"/>
+<TextView android:id="@+id/meter_home_long_label" style="@style/MeterHomeLabel" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="13sp" android:text="@string/meter_home_week"/>
+<TextView android:id="@+id/meter_home_long_reset" style="@style/MeterHomeLabel" android:layout_width="match_parent" android:layout_height="wrap_content" android:textSize="11sp" android:text="@string/meter_home_dash"/>
+</LinearLayout>
+<FrameLayout android:layout_width="7dp" android:layout_height="1dp"/>
+<LinearLayout android:id="@+id/meter_home_history" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" style="@style/MeterHomeTile">
+<ImageView android:layout_width="23dp" android:layout_height="23dp" android:src="@drawable/meter_home_history_icon" android:tint="@color/meter_home_ink" android:importantForAccessibility="no"/>
+<TextView style="@style/MeterHomeLabel" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="4dp" android:textSize="12sp" android:text="@string/meter_home_history"/>
+</LinearLayout>
+</LinearLayout>
+</LinearLayout>

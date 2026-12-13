@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gpt_home_title">ChatGPT</string>
+    <string name="gpt_home_name">ChatGPT shortcuts · Material</string>
+    <string name="gpt_home_description">Open ChatGPT or choose an attachment</string>
+    <string name="gpt_home_open">Open ChatGPT</string>
+    <string name="gpt_home_web">Browser</string>
+    <string name="gpt_home_camera">Camera</string>
+    <string name="gpt_home_photo">Photos</string>
+    <string name="gpt_home_file">File</string>
+    <string name="gpt_home_no_share">ChatGPT could not open this attachment. Attach it in the app.</string>
+    <string name="gpt_home_no_picker">This action is unavailable on this device.</string>
+</resources>

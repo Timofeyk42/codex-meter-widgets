@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@android:id/background" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="12dp" android:background="@drawable/gpt_home_board_shape">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="62dp" android:orientation="horizontal" android:gravity="center_vertical" android:background="@drawable/gpt_home_primary">
+        <LinearLayout android:id="@+id/gpt_home_open" android:layout_width="0dp" android:layout_height="match_parent" android:orientation="horizontal" android:gravity="start|center_vertical" android:contentDescription="@string/gpt_home_open" android:layout_weight="1" android:paddingStart="19dp">
+            <ImageView android:layout_width="21dp" android:layout_height="21dp" android:src="@drawable/ic_provider_codex" android:tint="@color/gpt_widget_on_primary" android:importantForAccessibility="no"/>
+            <TextView style="@style/GptHomeTitle" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_marginStart="12dp" android:text="@string/gpt_home_title" android:textSize="17sp" android:importantForAccessibility="no"/>
+        </LinearLayout>
+    </LinearLayout>
+    <FrameLayout android:layout_width="1dp" android:layout_height="12dp" android:importantForAccessibility="no"/>
+    <LinearLayout android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:orientation="horizontal">
+        <LinearLayout android:id="@+id/gpt_home_camera" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" style="@style/GptHomeTile" android:contentDescription="@string/gpt_home_camera">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/gpt_home_camera" android:tint="@color/gpt_widget_on_action" android:importantForAccessibility="no"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="7dp" android:gravity="center" android:fontFamily="sans-serif-medium" android:includeFontPadding="false" android:maxLines="2" android:ellipsize="end" android:textSize="12sp" android:textColor="@color/gpt_widget_on_action" android:text="@string/gpt_home_camera" android:importantForAccessibility="no"/>
+        </LinearLayout>
+        <FrameLayout android:layout_width="8dp" android:layout_height="1dp" android:importantForAccessibility="no"/>
+        <LinearLayout android:id="@+id/gpt_home_photo" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" style="@style/GptHomeTile" android:contentDescription="@string/gpt_home_photo">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/gpt_home_photo" android:tint="@color/gpt_widget_on_action" android:importantForAccessibility="no"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="7dp" android:gravity="center" android:fontFamily="sans-serif-medium" android:includeFontPadding="false" android:maxLines="2" android:ellipsize="end" android:textSize="12sp" android:textColor="@color/gpt_widget_on_action" android:text="@string/gpt_home_photo" android:importantForAccessibility="no"/>
+        </LinearLayout>
+        <FrameLayout android:layout_width="8dp" android:layout_height="1dp" android:importantForAccessibility="no"/>
+        <LinearLayout android:id="@+id/gpt_home_file" android:layout_width="0dp" android:layout_height="match_parent" android:layout_weight="1" style="@style/GptHomeTile" android:contentDescription="@string/gpt_home_file">
+            <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/gpt_home_file" android:tint="@color/gpt_widget_on_action" android:importantForAccessibility="no"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="7dp" android:gravity="center" android:fontFamily="sans-serif-medium" android:includeFontPadding="false" android:maxLines="2" android:ellipsize="end" android:textSize="12sp" android:textColor="@color/gpt_widget_on_action" android:text="@string/gpt_home_file" android:importantForAccessibility="no"/>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="dashboard_current">Current</string>
+    <string name="dashboard_unavailable">Usage unavailable</string>
+    <string name="dashboard_limit_reached">Limit reached</string>
+    <string name="dashboard_plan">%1$s plan</string>
+    <string name="dashboard_fast_short">Rapid 5-hour usage</string>
+    <string name="dashboard_fast_week">Rapid weekly usage</string>
+    <string name="dashboard_fast_month">Rapid monthly usage</string>
+    <plurals name="dashboard_reset_credits">
+        <item quantity="one">%d reset credit</item>
+        <item quantity="other">%d reset credits</item>
+    </plurals>
+</resources>

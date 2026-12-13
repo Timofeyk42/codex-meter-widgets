@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <array name="preferences_darkmode_entries_image">
+        <item>@drawable/display_help_light_mode</item>
+        <item>@drawable/display_help_dark_mode</item>
+    </array>
+    <string-array name="preferences_darkmode_entries">
+        <item>Light</item>
+        <item>Dark</item>
+    </string-array>
+    <string-array name="preferences_darkmode_values">
+        <item>light</item>
+        <item>dark</item>
+    </string-array>
+
+    <string-array name="settings_refresh_combined_entries">
+        <item>Automatic (recommended)</item>
+        <item>Every 5 minutes</item><item>Every 10 minutes</item><item>Every 15 minutes</item>
+        <item>Every 30 minutes</item><item>Every hour</item><item>Every 2 hours</item>
+    </string-array>
+    <string-array name="settings_refresh_combined_values">
+        <item>automatic</item><item>5</item><item>10</item><item>15</item><item>30</item>
+        <item>60</item><item>120</item>
+    </string-array>
+    <string-array name="settings_update_channel_entries">
+        <item>Stable</item>
+        <item>Alpha (early builds)</item>
+    </string-array>
+    <string-array name="settings_update_channel_values">
+        <item>stable</item>
+        <item>alpha</item>
+    </string-array>
+    <string-array name="settings_update_interval_entries">
+        <item>Every hour</item>
+        <item>Every 6 hours</item>
+        <item>Every 12 hours</item>
+        <item>Daily</item>
+        <item>Weekly</item>
+    </string-array>
+    <string-array name="settings_update_interval_values">
+        <item>1</item>
+        <item>6</item>
+        <item>12</item>
+        <item>24</item>
+        <item>168</item>
+    </string-array>
+    <string-array name="settings_metric_entries">
+        <item>Both</item><item>5-hour</item><item>Weekly</item>
+    </string-array>
+    <string-array name="settings_metric_values">
+        <item>both</item><item>five_hour</item><item>weekly</item>
+    </string-array>
+    <string-array name="settings_alert_style_entries">
+        <item>Silent</item><item>Notification sound</item><item>Alarm sound</item>
+    </string-array>
+    <string-array name="settings_alert_style_values">
+        <item>silent</item><item>notification</item><item>alarm</item>
+    </string-array>
+    <string-array name="settings_threshold_entries">
+        <item>Always</item><item>10% or lower</item><item>25% or lower</item>
+        <item>50% or lower</item><item>75% or lower</item>
+    </string-array>
+    <string-array name="settings_threshold_values">
+        <item>100</item><item>10</item><item>25</item><item>50</item><item>75</item>
+    </string-array>
+    <string-array name="usage_pace_sensitivity_entries">
+        <item>Off</item>
+        <item>Sensitive</item>
+        <item>Balanced</item>
+        <item>Relaxed</item>
+    </string-array>
+    <string-array name="usage_pace_sensitivity_values">
+        <item>off</item>
+        <item>sensitive</item>
+        <item>balanced</item>
+        <item>relaxed</item>
+    </string-array>
+    <string-array name="settings_reset_auto_lead_entries">
+        <item>1 minute before it expires</item>
+        <item>15 minutes before it expires</item>
+        <item>30 minutes before it expires</item>
+        <item>1 hour before it expires</item>
+        <item>2 hours before it expires</item>
+        <item>6 hours before it expires</item>
+        <item>12 hours before it expires</item>
+        <item>24 hours before it expires</item>
+    </string-array>
+    <string-array name="settings_reset_auto_lead_values">
+        <item>60000</item><item>900000</item><item>1800000</item><item>3600000</item>
+        <item>7200000</item><item>21600000</item><item>43200000</item><item>86400000</item>
+    </string-array>
+    <string-array name="settings_reset_auto_threshold_entries">
+        <item>0% (limit reached)</item><item>1%</item><item>2%</item><item>5%</item><item>10%</item>
+    </string-array>
+    <string-array name="settings_reset_auto_threshold_values">
+        <item>0</item><item>1</item><item>2</item><item>5</item><item>10</item>
+    </string-array>
+    <string-array name="settings_reset_auto_metric_entries">
+        <item>5-hour or weekly limit</item><item>Weekly limit only</item><item>5-hour limit only</item>
+    </string-array>
+    <string-array name="settings_reset_auto_metric_values">
+        <item>both</item><item>weekly</item><item>five_hour</item>
+    </string-array>
+</resources>

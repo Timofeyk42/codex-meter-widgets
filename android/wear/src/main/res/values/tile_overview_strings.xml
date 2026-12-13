@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="tile_overview_details">Details</string>
+    <string name="tile_overview_5h">5 hours</string>
+    <string name="tile_overview_day">Day</string>
+    <string name="tile_overview_week">Week</string>
+    <string name="tile_overview_month">Month</string>
+    <string name="tile_overview_hours_count">%1$d h</string>
+    <string name="tile_overview_reset_soon">Soon</string>
+    <string name="tile_overview_minutes">%1$d min</string>
+    <string name="tile_overview_clock">%1$d:%2$02d</string>
+    <string name="tile_overview_days">%1$d d</string>
+    <string name="tile_overview_days_hours">%1$dd %2$dh</string>
+</resources>

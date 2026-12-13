@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" android:id="@android:id/background" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:padding="12dp" android:background="@drawable/gpt_home_strip_shape">
+    <LinearLayout android:id="@+id/gpt_home_open" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" android:gravity="center" android:background="@drawable/gpt_home_primary" android:contentDescription="@string/gpt_home_open">
+        <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/ic_provider_codex" android:tint="@color/gpt_widget_on_primary" android:importantForAccessibility="no"/>
+    </LinearLayout>
+    <FrameLayout android:layout_width="1dp" android:layout_height="8dp" android:importantForAccessibility="no"/>
+    <LinearLayout android:id="@+id/gpt_home_camera" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1" style="@style/GptHomeTile" android:contentDescription="@string/gpt_home_camera">
+        <ImageView android:layout_width="24dp" android:layout_height="24dp" android:src="@drawable/gpt_home_camera" android:tint="@color/gpt_widget_on_action" android:importantForAccessibility="no"/>
+    </LinearLayout>
+</LinearLayout>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <PreferenceCategory android:title="Refresh">
+        <!-- One list for both the mode and the manual interval; summary set in code. -->
+        <ListPreference
+            android:entries="@array/settings_refresh_combined_entries"
+            android:entryValues="@array/settings_refresh_combined_values"
+            android:key="refresh_schedule_ui"
+            android:title="Refresh usage" />
+        <SwitchPreferenceCompat
+            android:key="refresh_on_launch"
+            android:title="Refresh when opening the app" />
+    </PreferenceCategory>
+
+    <PreferenceCategory android:title="Dashboard">
+        <!-- Which cards appear, and their order, per dashboard tab. -->
+        <Preference
+            android:key="dashboard_reorder_ui"
+            android:summary="Choose and arrange each tab's cards"
+            android:title="Edit dashboard" />
+        <SwitchPreferenceCompat
+            android:key="usage_pace_enabled_ui"
+            android:summary="How long your current allowance may last"
+            android:title="Usage estimates" />
+        <ListPreference
+            android:entries="@array/usage_pace_sensitivity_entries"
+            android:entryValues="@array/usage_pace_sensitivity_values"
+            android:key="usage_pace_sensitivity_ui"
+            android:title="Fast-usage warnings"
+            app:useSimpleSummaryProvider="true" />
+    </PreferenceCategory>
+
+</PreferenceScreen>

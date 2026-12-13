@@ -1,0 +1,13 @@
+<resources>
+    <string name="token_activity_name">Token activity</string>
+    <string name="token_activity_description">Daily token totals from your Codex profile</string>
+    <string name="token_activity_empty">Waiting for profile data</string>
+    <string name="token_activity_refresh">Refresh</string>
+    <string name="token_activity_help">Daily totals come from your Codex profile, not from local logs. Today’s total may appear with a delay.</string>
+    <string name="token_activity_loaded">Latest date: %1$s · %2$s active days</string>
+    <string name="token_activity_error">Could not refresh the profile. Any saved history is unchanged.</string>
+    <string name="token_activity_summary">Codex token activity, %1$d weeks, %2$s tokens</string>
+    <string name="token_activity_signin">Sign in to Codex Meter</string>
+    <string name="token_activity_signed_out">Sign in to get token activity</string>
+    <string name="token_activity_no_days">No daily activity in the profile yet</string>
+</resources>

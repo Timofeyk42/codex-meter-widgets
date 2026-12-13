@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="meter_home_title">Codex Meter</string>
+    <string name="meter_home_name">Лимиты Codex · Material</string>
+    <string name="meter_home_description">Остатки лимитов Codex и быстрые действия</string>
+    <string name="meter_home_five">5 часов</string>
+    <string name="meter_home_week">Неделя</string>
+    <string name="meter_home_month">Месяц</string>
+    <string name="meter_home_history">История</string>
+    <string name="meter_home_settings">Настройки</string>
+    <string name="meter_home_refresh">Обновить</string>
+    <string name="meter_home_next">След. сброс</string>
+    <string name="meter_home_updated">Обновлено</string>
+    <string name="meter_home_dash">—</string>
+    <string name="meter_home_signed_out">Войди, чтобы увидеть лимиты</string>
+    <string name="meter_home_empty">Ждём данные</string>
+    <string name="meter_home_cached">Сохранённые данные</string>
+    <string name="meter_home_full_window">5:00</string>
+</resources>

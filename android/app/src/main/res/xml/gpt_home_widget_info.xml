@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<appwidget-provider xmlns:android="http://schemas.android.com/apk/res/android"
+    android:description="@string/gpt_home_description"
+    android:minWidth="190dp"
+    android:minHeight="128dp"
+    android:targetCellWidth="3"
+    android:targetCellHeight="2"
+    android:minResizeWidth="48dp"
+    android:minResizeHeight="48dp"
+    android:maxResizeHeight="435dp"
+    android:resizeMode="horizontal|vertical"
+    android:initialLayout="@layout/gpt_home_board"
+    android:previewLayout="@layout/gpt_home_board"
+    android:updatePeriodMillis="0"
+    android:widgetCategory="home_screen"/>

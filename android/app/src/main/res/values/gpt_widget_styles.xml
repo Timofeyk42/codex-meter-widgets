@@ -1,0 +1,6 @@
+<resources>
+    <style name="GptHomeTile" parent="MeterHomeTile"><item name="android:background">@drawable/gpt_home_action</item></style>
+    <style name="GptHomeTitle" parent="MeterHomeTitle"><item name="android:textColor">@color/gpt_widget_on_primary</item></style>
+    <style name="GptHomeValue" parent="MeterHomeValue"><item name="android:textColor">@color/gpt_widget_on_action</item></style>
+    <style name="GptHomeLabel" parent="MeterHomeLabel"><item name="android:textColor">@color/gpt_widget_secondary</item></style>
+</resources>

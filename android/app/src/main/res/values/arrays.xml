@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string-array name="app_design_entries">
+        <item>Material 3</item>
+        <item>One UI 8.5</item>
+        <item>One UI 9</item>
+        <item>Liquid Glass</item>
+    </string-array>
+    <string-array name="app_design_values">
+        <item>material_3</item>
+        <item>classic</item>
+        <item>one_ui_9</item>
+        <item>liquid_glass</item>
+    </string-array>
+    <string-array name="now_bar_display_mode_entries">
+        <item>Automatic (recommended)</item>
+        <item>Android Live Update</item>
+        <item>Samsung compatibility</item>
+    </string-array>
+    <string-array name="now_bar_display_mode_values">
+        <item>auto</item>
+        <item>android_live_update</item>
+        <item>samsung_compatibility</item>
+    </string-array>
+
+    <string-array name="now_bar_percent_mode_entries">
+        <item>Auto</item>
+        <item>5-hour usage</item>
+        <item>Weekly usage</item>
+    </string-array>
+    <string-array name="now_bar_percent_mode_values">
+        <item>auto</item>
+        <item>five_hour</item>
+        <item>weekly</item>
+    </string-array>
+
+    <array name="widget_support_cell_sizes">
+        <item>2x1</item>
+        <item>2x2</item>
+        <item>2x3</item>
+        <item>2x4</item>
+        <item>2x5</item>
+        <item>2x6</item>
+        <item>2x7</item>
+        <item>3x1</item>
+        <item>3x2</item>
+        <item>3x3</item>
+        <item>3x4</item>
+        <item>3x5</item>
+        <item>3x6</item>
+        <item>3x7</item>
+        <item>4x1</item>
+        <item>4x2</item>
+        <item>4x3</item>
+        <item>4x4</item>
+        <item>4x5</item>
+        <item>4x6</item>
+        <item>4x7</item>
+        <item>5x1</item>
+        <item>5x2</item>
+        <item>5x3</item>
+        <item>5x4</item>
+        <item>5x5</item>
+        <item>5x6</item>
+        <item>5x7</item>
+        <item>6x1</item>
+        <item>6x2</item>
+        <item>6x3</item>
+        <item>6x4</item>
+        <item>6x5</item>
+        <item>6x6</item>
+        <item>6x7</item>
+        <item>7x1</item>
+        <item>7x2</item>
+        <item>7x3</item>
+        <item>7x4</item>
+        <item>7x5</item>
+        <item>7x6</item>
+        <item>7x7</item>
+    </array>
+</resources>

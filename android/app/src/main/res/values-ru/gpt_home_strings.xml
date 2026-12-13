@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gpt_home_title">ChatGPT</string>
+    <string name="gpt_home_name">Быстрые действия ChatGPT · Material</string>
+    <string name="gpt_home_description">Открыть ChatGPT или выбрать вложение</string>
+    <string name="gpt_home_open">Открыть ChatGPT</string>
+    <string name="gpt_home_web">В браузере</string>
+    <string name="gpt_home_camera">Камера</string>
+    <string name="gpt_home_photo">Фото</string>
+    <string name="gpt_home_file">Файл</string>
+    <string name="gpt_home_no_share">ChatGPT не открыл это вложение. Прикрепи его в приложении.</string>
+    <string name="gpt_home_no_picker">Это действие недоступно на устройстве.</string>
+</resources>

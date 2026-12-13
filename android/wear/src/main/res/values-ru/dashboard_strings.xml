@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="wear_settings">Настройки</string>
+    <string name="wear_refresh">Обновить</string>
+    <string name="wear_toggle_monitor">Мониторинг</string>
+    <string name="wear_start_monitor">Включить мониторинг</string>
+    <string name="wear_stop_monitor">Выключить мониторинг</string>
+    <string name="wear_refresh_requested">Запрос отправлен</string>
+    <string name="wear_waiting_phone">Нет связи с телефоном</string>
+    <string name="wear_waiting_sync">Ожидаем данные</string>
+    <string name="wear_sign_in_phone">Войди на телефоне</string>
+    <string name="wear_refreshing">Обновление…</string>
+    <string name="wear_refresh_failed">Не удалось обновить · %1$s</string>
+    <string name="wear_phone_updated">Обновлено · %1$s</string>
+    <string name="wear_stale_updated">Данные могли устареть · %1$s</string>
+    <string name="wear_enable_notifications">Разреши уведомления для мониторинга</string>
+    <string name="wear_monitor_waiting">Ожидаем данные</string>
+    <string name="wear_providers">Источники</string>
+    <string name="wear_providers_hint">Выбери, что показывать на часах</string>
+    <string name="wear_provider_signed_out">Войди на телефоне</string>
+    <string name="wear_provider_waiting">Ожидаем данные</string>
+    <string name="wear_provider_following">%1$s · выбран</string>
+    <string name="wear_provider_usage">Лимиты %1$s</string>
+    <string name="dashboard_current">Текущий</string>
+    <string name="dashboard_unavailable">Лимиты недоступны</string>
+    <string name="dashboard_limit_reached">Лимит исчерпан</string>
+    <string name="dashboard_plan">Тариф %1$s</string>
+    <string name="dashboard_fast_short">Быстро тратится лимит на 5 часов</string>
+    <string name="dashboard_fast_week">Быстро тратится недельный лимит</string>
+    <string name="dashboard_fast_month">Быстро тратится месячный лимит</string>
+    <plurals name="dashboard_reset_credits">
+        <item quantity="one">%d кредит на сброс</item>
+        <item quantity="few">%d кредита на сброс</item>
+        <item quantity="many">%d кредитов на сброс</item>
+        <item quantity="other">%d кредита на сброс</item>
+    </plurals>
+</resources>

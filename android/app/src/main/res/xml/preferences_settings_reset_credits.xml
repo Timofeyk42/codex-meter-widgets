@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
+    <PreferenceCategory android:key="reset_credit_auto_use_category" android:title="Codex">
+        <Preference android:key="reset_credit_status_ui" android:title="Your resets" />
+    </PreferenceCategory>
+    <PreferenceCategory android:key="claude_saved_reset_category" android:title="Claude Code">
+        <Preference android:key="claude_saved_reset_status_ui" android:title="Your resets" />
+        <Preference android:key="claude_saved_reset_check_ui"
+            android:summary="Ask Anthropic now and show what it reports"
+            android:title="Check with Anthropic" />
+    </PreferenceCategory>
+</PreferenceScreen>

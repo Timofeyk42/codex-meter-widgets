@@ -1,0 +1,17 @@
+<resources>
+    <color name="gpt_widget_surface">#262D3D</color>
+    <color name="gpt_widget_action">#3D4456</color>
+    <color name="gpt_widget_primary">#4C3C62</color>
+    <color name="gpt_widget_on_primary">#F0DAFF</color>
+    <color name="gpt_widget_on_action">#DDE6FA</color>
+    <color name="gpt_widget_secondary">#BAC5DA</color>
+    <color name="token_activity_surface">#181A22</color>
+    <color name="token_activity_0">#292D39</color>
+    <color name="token_activity_1">#343F60</color>
+    <color name="token_activity_2">#435986</color>
+    <color name="token_activity_3">#5774A7</color>
+    <color name="token_activity_4">#7090C4</color>
+    <color name="token_activity_5">#8EADE4</color>
+    <color name="token_activity_6">#C0D3FF</color>
+    <color name="widget_system_accent">#AAC0F8</color>
+</resources>

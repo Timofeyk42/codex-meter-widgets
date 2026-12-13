@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="meter_home_base">#E7E7E7</color>
+    <color name="meter_home_tile">#F5F5F5</color>
+    <color name="meter_home_ink">#212121</color>
+    <color name="meter_home_secondary">#484848</color>
+</resources>
